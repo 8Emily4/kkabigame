@@ -6,3 +6,20 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Vercel
+.vercel
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite local env
+*.local
+
+# Windows
+Thumbs.db
